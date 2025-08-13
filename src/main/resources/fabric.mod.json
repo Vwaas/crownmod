@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "crownmod",
+	"version": "${version}",
+	"name": "Crown Mod",
+	"description": "This mod adds a crown!(and maybe other stuff as well).",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/crownmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.rat66.crownmod.Crownmod"
+		],
+		"fabric-datagen": [
+			"net.rat66.crownmod.CrownmodDataGenerator"
+		]
+	},
+	"mixins": [
+		"crownmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
