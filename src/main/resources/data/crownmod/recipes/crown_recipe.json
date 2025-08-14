@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NIN",
+    "IRI"
+  ],
+  "key": {
+    "N": {"item": "minecraft:gold_nugget"},
+    "I": {"item": "minecraft:gold_ingot"},
+    "R": {"item": "crownmod:ruby"}
+  },
+  "result": {"item": "crownmod:gold_crown"}
+}
